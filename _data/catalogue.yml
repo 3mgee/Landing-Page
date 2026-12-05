@@ -14,7 +14,7 @@
   year: 2026
   medium: "Watercolour, ink, colour pencils"
   dimensions: "22 x 30 in"
-  status: "Available"
+  status: "Sold"
   price: "\u20b985,000"
   image: "MansiGupta_TheWeightofit02092026_WatercolourMixedMedia_22x30in.jpeg"
 
@@ -24,7 +24,7 @@
   year: 2026
   medium: "Watercolour, gouache"
   dimensions: "22 x 30 in"
-  status: "Available"
+  status: "Sold"
   price: "\u20b975,000"
   image: "MansiGupta_TheWeightofit15092026_WatercolourMixedMedia_22x30in.jpeg"
 
@@ -79,26 +79,6 @@
   image: "MansiGupta_LightinShade250825_WatercolourMixedMedia_13x20in_2025.jpeg"
 
 - collection: "Be Here Now"
-  id: "2024-BHN-010624"
-  title: "Be Here Now 010624"
-  year: 2024
-  medium: "Watercolour, ink, on paper"
-  dimensions: "5.8 x 8.3 in"
-  status: "Available"
-  price: "\u20b98,000"
-  image: "MansiGupta_BeHereNow_010624.jpeg"
-
-- collection: "Be Here Now"
-  id: "2024-BHN-060624"
-  title: "Be Here Now 060624"
-  year: 2024
-  medium: "Watercolour, ink, on paper"
-  dimensions: "4.1 x 5.8 in"
-  status: "Available"
-  price: "\u20b96,000"
-  image: "MansiGupta_BeHereNow_060624-1.jpeg"
-
-- collection: "Be Here Now"
   id: "2024-BHN-100724"
   title: "Be Here Now 100724"
   year: 2024
@@ -109,26 +89,6 @@
   image: "MansiGupta_BeHereNow_100724.jpeg"
 
 - collection: "Be Here Now"
-  id: "2024-BHN-190624"
-  title: "Be Here Now 190624"
-  year: 2024
-  medium: "Watercolour, ink, on paper"
-  dimensions: "11.7 x 8.3 in"
-  status: "Available"
-  price: "\u20b922,000"
-  image: "MansiGupta_BeHereNow_190624.jpeg"
-
-- collection: "Be Here Now"
-  id: "2024-BHN-200524"
-  title: "Be Here Now 200524"
-  year: 2024
-  medium: "Watercolour, ink, on paper"
-  dimensions: "5.8 in x 8.3 in"
-  status: "Available"
-  price: "\u20b98,000"
-  image: "MansiGupta_BeHereNow_200524.jpeg"
-
-- collection: "Be Here Now"
   id: "2024-BHN-230324"
   title: "Be Here Now 230324"
   year: 2024
@@ -137,16 +97,6 @@
   status: "Available"
   price: "\u20b96,000"
   image: "MansiGupta_BeHereNow_230324.jpeg"
-
-- collection: "Be Here Now"
-  id: "2024-BHN-310324"
-  title: "Be Here Now 310324"
-  year: 2024
-  medium: "Watercolour, ink, on paper"
-  dimensions: "11.7 x 8.3 in"
-  status: "Available"
-  price: "\u20b922,000"
-  image: "MansiGupta_BeHereNow_310324.jpeg"
 
 - collection: "Be Here Now"
   id: "2025-BHN-070325"
@@ -229,26 +179,6 @@
   image: "MansiGupta_LostInTheLine_000524-2.jpeg"
 
 - collection: "Lost in the Line"
-  id: "2024-LIL-000524"
-  title: "Lost in the Line 000524"
-  year: 2024
-  medium: "Fountain pen, ink on paper"
-  dimensions: "4.1 x 5.8 in"
-  status: "Available"
-  price: "\u20b96,000"
-  image: "MansiGupta_LostInTheLine_000524.jpeg"
-
-- collection: "Lost in the Line"
-  id: "2024-LIL-020824"
-  title: "Lost in the Line 020824"
-  year: 2024
-  medium: "Fountain pen, ink on paper"
-  dimensions: "4.1 x 5.8 in"
-  status: "Available"
-  price: "\u20b96,000"
-  image: "MansiGupta_LostInTheLine_020824.jpeg"
-
-- collection: "Lost in the Line"
   id: "2025-LIL-030125"
   title: "Lost in the Line 030125"
   year: 2025
@@ -267,16 +197,6 @@
   status: "Available"
   price: "\u20b96,000"
   image: "MansiGupta_LostInTheLine_030524.jpeg"
-
-- collection: "Lost in the Line"
-  id: "2024-LIL-040624"
-  title: "Lost in the Line 040624"
-  year: 2024
-  medium: "Fountain pen, ink on paper"
-  dimensions: "5.8 x 8.3 in"
-  status: "Available"
-  price: "\u20b98,000"
-  image: "MansiGupta_LostInTheLine_040624.jpeg"
 
 - collection: "Lost in the Line"
   id: "2025-LIL-280125"
